@@ -1,0 +1,116 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Inter', sans-serif;
+    background: #0b0b0e;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    background: #141418;
+    border-bottom: 2px solid #00f2ff;
+    position: relative;
+    z-index: 1000;
+}
+
+.logo { font-size: 24px; font-weight: 800; }
+.logo span { color: #00f2ff; }
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.city-selector button {
+    background: transparent;
+    border: 1px solid #00f2ff;
+    color: #00f2ff;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.city-selector button:hover {
+    background: #00f2ff;
+    color: #000;
+}
+
+.lang-selector {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.flag-icon {
+    width: 28px;
+    height: 20px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    object-fit: cover;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.flag-icon:hover {
+    transform: scale(1.15);
+    box-shadow: 0 0 10px rgba(0, 242, 255, 0.5);
+    border-color: #00f2ff;
+}
+
+#map { height: calc(100vh - 75px); width: 100%; }
+
+
+.leaflet-popup-content-wrapper {
+    background: #1a1a1f !important;
+    color: white !important;
+    padding: 0 !important;
+    overflow: hidden;
+    width: 250px;
+}
+
+.leaflet-popup-content {
+    margin: 0 !important;
+    width: 250px !important;
+}
+
+.club-image {
+    width: 250px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+    border-bottom: 2px solid #00f2ff;
+}
+
+.club-card { padding: 12px; }
+.club-card h3 { margin: 0 0 5px 0; color: #00f2ff; }
+
+.status-free { color: #00ff88; font-weight: bold; }
+.status-low { color: #ffcc00; font-weight: bold; }
+.status-full { color: #ff4444; font-weight: bold; }
+
+.chat-box { display: flex; gap: 5px; margin-top: 10px; }
+.chat-link {
+    flex: 1;
+    text-align: center;
+    padding: 7px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 11px;
+    color: white;
+}
+.tg { background: #0088cc; }
+.wa { background: #25d366; }
+
+@media (max-width: 600px) {
+    header { flex-direction: column; gap: 10px; padding: 10px; }
+    .header-right { width: 100%; justify-content: space-between; }
+    #map { height: calc(100vh - 120px); }
+}
